@@ -10,3 +10,5 @@
 +    รูป/วีดีโอ
 +    โรงหนัง
 +    รอบฉาย
+
+> [Diagram](https://github.com/up1/soa_group5/blob/master/service_diagram.pdf)
