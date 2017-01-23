@@ -2,7 +2,7 @@
 
       ![SpringBoot_1](https://github.com/up1/soa_group5/blob/master/WikiImage/SpringBoot/spring1.png)
 
-2. เปิด command line แล้วเปลี่ยน Directory ไปยัง Folder เพิ่งแตกไฟล์ โดยพิมพ์คำสั่ง cd __(Path Directory ของ Folder Demo-Service)__
+2. เปิด command line แล้วเปลี่ยน Directory ไปยัง Folder ที่เพิ่งแตกไฟล์ โดยพิมพ์คำสั่ง cd __(Path Directory ของ Folder Demo-Service)__
 
       ![SpringBoot_2](https://github.com/up1/soa_group5/blob/master/WikiImage/SpringBoot/spring2.png)
 
