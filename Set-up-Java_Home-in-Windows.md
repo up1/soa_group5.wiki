@@ -1,6 +1,6 @@
 
 1. เปิด command line โดยไปที่ Start > Run > พิมพ์ลงในช่องค้นหาว่า cmd > กด OK จะได้หน้าต่างดังรูป 
-          ![SetupJava_1](soa_group5/WikiImage/JavaHome/java1.png) 
+          ![SetupJava_1](https://github.com/up1/soa_group5/blob/master/WikiImage/JavaHome/java1.png) 
 
 2. พิมพ์คำสั่ง java -version เพื่อตรวจสอบว่าติดตั้ง Java ไว้หรือไม่ หากยังไม่ติดตั้ง ให้ติดตั้งให้เรียบร้อย
 
