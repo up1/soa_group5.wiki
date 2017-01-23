@@ -7,7 +7,7 @@
 
 3. Copy Path Directory ที่ติดตั้ง Java ไว้ เช่น C:\Program Files (x86)\Java\jdk1.8.0_121
 
-4. กลับมายังหน้าต่าง command line พิมพ์คำสั่ง set JAVA_HOME=<Path Directory ที่ Copy ไว้> ดังรูป
+4. กลับมายังหน้าต่าง command line พิมพ์คำสั่ง set JAVA_HOME=/<Path Directory ที่ Copy ไว้/> ดังรูป
 
 5. พิมพ์คำสั่ง set Path=.;%JAVA_HOME%\bin;%PATH%
 
