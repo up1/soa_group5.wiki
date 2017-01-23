@@ -26,8 +26,8 @@
     ![SetupJava_6](https://github.com/up1/soa_group5/blob/master/WikiImage/JavaHome/java6.png)
 
 
-__*****เมื่อทำเสร็จขั้นตอนที่ 7 แล้ว ห้ามปิดหน้าต่าง command line เพราะจะใช้ในการ Setup Maven ต่อ [ไปยังขั้นตอน setup Maven](How to setup Maven)__ 
+__***เมื่อทำเสร็จขั้นตอนที่ 7 แล้ว ห้ามปิดหน้าต่าง command line เพราะจะใช้ในการ Setup Maven ต่อ [ไปยังขั้นตอน setup Maven](How to setup Maven)__ 
 
-__***หากปิดหน้าต่าง command line เมื่อเปิดขึ้นมาใหม่ ต้องทำขั้นตอน 3,4,5 ใหม่ทุกครั้ง__
+__**หากปิดหน้าต่าง command line เมื่อเปิดขึ้นมาใหม่ ต้องทำขั้นตอน 3,4,5 ใหม่ทุกครั้ง__
 
 [กลับสู่หน้า Home](https://github.com/up1/soa_group5/wiki)
