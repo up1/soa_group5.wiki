@@ -7,12 +7,12 @@
 
 3. Copy Path Directory ที่ติดตั้ง Java ไว้ เช่น C:\Program Files (x86)\Java\jdk1.8.0_121
 
-4. กลับมายังหน้าต่าง command line พิมพ์คำสั่ง set JAVA_HOME=**<Path Directory ที่ Copy ไว้>** ดังรูป
+4. กลับมายังหน้าต่าง command line พิมพ์คำสั่ง set JAVA_HOME=<Path Directory ที่ Copy ไว้> ดังรูป
 
 5. พิมพ์คำสั่ง set Path=.;%JAVA_HOME%\bin;%PATH%
 
 6. พิมพ์คำสั่ง javac -version หากขึ้นดังรูป แสดงว่าถูกต้อง
 
-***** หากปิดหน้าต่าง command line เมื่อเปิดขึ้นมาใหม่ ต้องทำขั้นตอน 3,4,5 ใหม่ทุกครั้ง *****
+** หากปิดหน้าต่าง command line เมื่อเปิดขึ้นมาใหม่ ต้องทำขั้นตอน 3,4,5 ใหม่ทุกครั้ง **
 
 [Go to Home](https://github.com/up1/soa_group5/wiki)
