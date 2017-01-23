@@ -1,1 +1,1 @@
-1. เข้าเว็บไซต์ https://maven.apache.org/download.cgi เพื่อ Download **Apache Maven version 3.3.9**
+1. เข้าเว็บไซต์ https://maven.apache.org/download.cgi เพื่อดาวน์โหลด Apache Maven version 3.3.9
