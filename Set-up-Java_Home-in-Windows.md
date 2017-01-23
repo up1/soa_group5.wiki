@@ -27,4 +27,4 @@
 
 __***หากปิดหน้าต่าง command line เมื่อเปิดขึ้นมาใหม่ ต้องทำขั้นตอน 3,4,5 ใหม่ทุกครั้ง__
 
-[Go to Home](https://github.com/up1/soa_group5/wiki)
+[กลับสู่หน้า Home](https://github.com/up1/soa_group5/wiki)
