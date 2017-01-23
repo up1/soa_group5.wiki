@@ -28,4 +28,5 @@
 
 ___
 
+__*** เมื่อเสร็จขั้นตอนที่ 7 แล้ว ไม่ต้องปิด command line ให้ไปทำ [First Service with Spring Boot](First Service with Spring Boot)
 [กลับสู่หน้า Home](Home)
