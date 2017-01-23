@@ -1,3 +1,3 @@
 Welcome to the soa_group5 wiki!
 
-[ไปหน้า test](TEST)
+[ขั้นตอนการ Setup JAVA_HOME ใน Windows]()
