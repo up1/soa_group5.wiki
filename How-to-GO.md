@@ -1,2 +1,2 @@
 1. ไปที่ Https://golang.org 
-![](https://drive.google.com/open?id=0B2jQD6PUghAmUkVWMjR4cFZWaG8)
+![](<a href="https://www.mx7.com/view2/zE7rvxclaV6gESe2" target="_blank"><img border="0" src="https://www.mx7.com/i/c42/TmvBmf.PNG" /></a>)
