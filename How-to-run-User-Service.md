@@ -1,6 +1,8 @@
 #Setup MySQL
-
-
+![login to mysql server](https://github.com/up1/soa_group5/blob/master/WikiImage/MySQL/login%20to%20mysql.PNG)
+![check database](https://github.com/up1/soa_group5/blob/master/WikiImage/MySQL/show%20database.PNG)
+![if database "demo" doesn't exist , create it](https://github.com/up1/soa_group5/blob/master/WikiImage/MySQL/create%20database.PNG)
+![check again](https://github.com/up1/soa_group5/blob/master/WikiImage/MySQL/check%20again.PNG)
 
 
 
