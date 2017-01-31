@@ -5,7 +5,7 @@
 
 
 #Building and Running Service
-*    Clone or Download .ZIP files from source
+*    Clone or Download .ZIP files from [source](https://github.com/up1/soa_group5)
 *    Open command line (Make sure the current position in command line is in the downloaded source)
 *    Type "cd assignment 2" and enter
 *    Type "mvn clean package" and enter
