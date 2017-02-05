@@ -4,4 +4,8 @@
 * [First Service with Spring Boot](First Service with Spring Boot)
 
 ## Assignment 2
-* [การติดตั้งและใช้งาน GO](GO TEST)
+* [Setup Database with MySQL & How to run Service](How to run User Service)
+
+
+## Assignment 3
+* [การติดตั้งและใช้งาน GO Programming Language](GO TEST)
