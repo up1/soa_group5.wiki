@@ -16,6 +16,6 @@
 
   ![Go3](https://github.com/up1/soa_group5/blob/master/WikiImage/GO/Go3.png)
 
-- ติดตั้ง silk โดยพิมพ์ `go get github.com/matryer/silk` จะได้โปรแกรม silk อยู่ในโฟลเดอร์ day04
+- ติดตั้ง silk โดยพิมพ์ `go get github.com/matryer/silk` จะได้โปรแกรม silk อยู่ในโฟลเดอร์
 
   ![Go4](https://github.com/up1/soa_group5/blob/master/WikiImage/GO/Go4.png)
