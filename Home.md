@@ -8,4 +8,4 @@
 
 
 ## Assignment 3
-* [การติดตั้งและใช้งาน GO Programming Language](GO TEST)
+* [การติดตั้งและใช้งาน GO Programming Language](การติดตั้งและใช้งาน GO (ยังไม่เสร็จ))
