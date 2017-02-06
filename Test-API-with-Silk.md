@@ -1,7 +1,6 @@
-* สร้าง RESTful API ด้วย stubby4j โดยเข้าไปดาวน์โหลดไฟล์ .jar ที่ [Download](http://search.maven.org/#search%7Cga%7C1%7Cstubby4j)
 
-* สร้างไฟล์ markdown เพื่อใช้ในการทดสอบ ตัวอย้างเช่น 
-## get_user_by_id.md
+* สร้างไฟล์ markdown เพื่อใช้ในการทดสอบ ตัวอย่างเช่น 
+## get_user_api_test.md
 ```
 # Get user information by ID
 
@@ -35,3 +34,15 @@ Get first 10 user.
 {"id":9,"firstname":"JJ","lastname":"JJJ"},{"id":10,"firstname":"II","lastname":"III"}]
     ```
  ```
+
+* ทดสอบ API ที่เขียนไว้ในไฟล์ get_user_api_test.md โดยพิมพ์ silk -silk.url="<url ของ API>"  <ไฟล์ markdown ที่เขียนอธิบาย API>
+
+ ![Silk2](https://github.com/up1/soa_group5/blob/master/WikiImage/Silk/Silk2.png)
+
+* หากผลการทดสอบตรงตามที่เขียนในไฟล์ markdown ผลที่ได้จะเป็นดังรูป
+
+ ![Silk3](https://github.com/up1/soa_group5/blob/master/WikiImage/Silk/Silk3.png)
+
+* หากผลการทดสอบไม่ถูกต้อง จะแสดงข้อผิดพลาดระหว่างสิ่งที่เขียนไว้ในไฟล์ markdown กับสิ่งที่ API แสดงผล
+
+ ![Silk4](https://github.com/up1/soa_group5/blob/master/WikiImage/Silk/Silk4.png)
