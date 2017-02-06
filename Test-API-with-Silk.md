@@ -37,7 +37,7 @@ Get first 10 user.
     ```
  ```
 
-* ทดสอบ API ที่เขียนไว้ในไฟล์ get_user_api_test.md โดยพิมพ์ silk -silk.url="<url ของ API>"  <ไฟล์ markdown ที่เขียนอธิบาย API>
+* ทดสอบ API ที่เขียนไว้ในไฟล์ get_user_api_test.md โดยพิมพ์ `silk -silk.url="<url ของ API>"  <ไฟล์ markdown ที่เขียนอธิบาย API>`
 
  ![Silk2](https://github.com/up1/soa_group5/blob/master/WikiImage/Silk/Silk2.png)
 
