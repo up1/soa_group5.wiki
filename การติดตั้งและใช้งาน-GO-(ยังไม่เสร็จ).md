@@ -2,8 +2,7 @@
 - กดที่แท็บ Documents
 - กดที่ Getting Start
 - กดที่ Download GO
-- เลือกโหลดโปรแกรมตาม OS ที่ใช้
-- ติดตั้งโปรแกรมที่โหลดมา
+- เลือกโหลดโปรแกรมตาม OS ที่ใช้ แล้วติดตั้งให้เรียบร้อย
   ![Go1](https://github.com/up1/soa_group5/blob/master/WikiImage/GO/Go1.png)
 
 - สร้างโฟลเดอร์ขึ้นมาเพื่อใช้เป็น workspace
