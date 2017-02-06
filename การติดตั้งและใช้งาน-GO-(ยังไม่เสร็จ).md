@@ -1,18 +1,18 @@
--เข้าเวป golang
-- กดที่แทบ Documents
-- กดที่ getting start
+- เข้าไปที่เว็บไซต์ https://golang.org/
+- กดที่แท็บ Documents
+- กดที่ Getting Start
 - กดที่ Download GO
 - เลือกโหลดโปรแกรมตาม OS ที่ใช้ 
 - ติดตั้งโปรแกรมที่โหลดมา
+  [Go1]()
 
-สร้างโฟลเดอร์
-- สมมติชื่อ day04
+- สร้างโฟลเดอร์ขึ้นมาเพื่อใช้เป็น workspace
+- เปิด Command Line ในโฟลเดอร์
+- set path ของ git โดยพิมพ์ set path=.;<ที่อยู่ของ Git\bin ในเครื่อง>;%path%
+  [Go2]()
 
-เปิด CMD ในโฟลเดอร์ day04
-- พิมพ์คำว่า go เพื่อเช็ค
-- พิมพ์คำว่า git ซึ่งมันไม่เจอ
-- เซ็ต path ของ git พิมพ์ set path=.;C:\Program Files (x86)\Git\bin;%path% (ตำแหน่งgitในเครื่อง)
-- พิมพ์ go get github.com/matryer/silk  มันจะหา gopath ไม่เจอ
-- เลยต้องเซตให้มัน พิมพ์ set gopath=D:\soa\day04 (ตำแหน่งโฟลเดอร์ในเครื่อง)
-- พิมพ์ go get github.com/matryer/silk จะได้โปรแกรม silk อยู่ในโฟลเดอร์ day04
-- วิธีรันไฟล bin\silk -silk.url=”http://localhost:8882/” get_user.md
+- set gopath โดยพิมพ์ set gopath=<ที่อยู่ของโฟลเดอร์ที่ใช้เป็น workspace>
+  [Go3]()
+
+- ติดตั้ง silk โดยพิมพ์ go get github.com/matryer/silk จะได้โปรแกรม silk อยู่ในโฟลเดอร์ day04
+  [Go4]()
