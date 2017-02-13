@@ -17,4 +17,4 @@
 * [Identify the resources](Identify the resources)
 * [Design the media types](Design the media types)
 * [Service design blueprint](Service design blueprint)
-* [Presentation Slide (PDF)]()
+* [Presentation Slide (PDF)](https://github.com/up1/soa_group5/blob/master/ShowtimeTH%20Presentation.pdf)
