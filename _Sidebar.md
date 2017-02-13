@@ -6,3 +6,8 @@
 * [Install GO Programming Language & Silk](Install GO Programming Language & Silk)
 * [Test API with Silk](Test API with Silk)
 * [Project](Project)
+  * List of requirements
+  * Identify the state transitions
+  * Identify the resources
+  * Design the media types 
+  * Service design blueprint
