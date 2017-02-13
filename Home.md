@@ -10,3 +10,11 @@
 ## Assignment 3
 * [การติดตั้งและใช้งาน GO Programming Language และ Silk](Install GO Programming Language & Silk)
 * [Test API with Silk](Test API with Silk)
+
+## Presentation
+* List of requirements
+* Identify the state transitions
+* Identify the resources
+* Design the media types 
+* Service design blueprint
+* Presentation Slide (PDF)
