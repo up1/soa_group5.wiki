@@ -12,9 +12,9 @@
 * [Test API with Silk](Test API with Silk)
 
 ## Presentation
-* List of requirements
-* Identify the state transitions
-* Identify the resources
-* Design the media types 
-* Service design blueprint
-* Presentation Slide (PDF)
+* [List of requirements](List of requirements)
+* [Identify the state transitions](Identify the state transitions)
+* [Identify the resources](Identify the resources)
+* [Design the media types](Design the media types)
+* [Service design blueprint](Service design blueprint)
+* [Presentation Slide (PDF)]()
