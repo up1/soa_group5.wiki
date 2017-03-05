@@ -11,3 +11,4 @@
   * [Identify the resources](Identify the resources)
   * [Design the media types](Design the media types)
   * [Service design blueprint](Service design blueprint)
+* [Run Web App and Setup CORS](Starting Web App & CORS)
