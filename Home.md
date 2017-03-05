@@ -18,3 +18,6 @@
 * [Design the media types](Design the media types)
 * [Service design blueprint](Service design blueprint)
 * [Presentation Slide (PDF)](https://github.com/up1/soa_group5/blob/master/ShowtimeTH%20Presentation.pdf)
+
+## Assignment 4
+* [Starting Web App and Setup Cross Origin Resource Sharing](Starting Web App & CORS)
