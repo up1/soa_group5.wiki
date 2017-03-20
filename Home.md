@@ -1,4 +1,4 @@
-# Assignment 1
+## Assignment 1
 * [ขั้นตอนการ Setup JAVA_HOME ใน Windows](https://github.com/up1/soa_group5/wiki/How-to-setup-JAVA_HOME-in-Windows)
 * [ขั้นตอนการ Setup Maven](https://github.com/up1/soa_group5/wiki/How-to-setup-Maven)
 * [First Service with Spring Boot](https://github.com/up1/soa_group5/wiki/First-Service-with-Spring-Boot)
