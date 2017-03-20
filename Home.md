@@ -1,4 +1,5 @@
 ## Assignment 1
+[Service Blueprint Design](https://github.com/up1/soa_group5/wiki/Service-design-blueprint)
 * [ขั้นตอนการ Setup JAVA_HOME ใน Windows](How to setup JAVA_HOME in Windows)
 * [ขั้นตอนการ Setup Maven](How to setup Maven)
 * [First Service with Spring Boot](First Service with Spring Boot)
