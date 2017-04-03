@@ -1,5 +1,5 @@
 # UI
-#Service & API
+# Service & API
 ## GET /showtime/movie/{id}
 * request : 
 ```javascript
