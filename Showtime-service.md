@@ -16,7 +16,7 @@ response
 	"show_theatre": "",
 	"show_system_type": "DIGITAL2D"
 }
-```javascript
+```
 
 GET showtime/cinema/{id}
 request
@@ -24,6 +24,7 @@ request
 
 response
 * 200 OK
+```javascript
 {
 	"showtime_id": 1,
 	"movie_id": 1,
@@ -35,16 +36,20 @@ response
 	"show_theatre": "",
 	"show_system_type": "DIGITAL2D"
 }
+```
 
 GET showtime/?movie_id={id}?cinema_id={id}
 request
+```javascript
 {
 	"movie_id": 1,
 	"cinema_id": 2,
 }
+```
 
 response
 * 200 OK
+```javascript
 {
 	"showtime_id": 1,
 	"movie_id": 4,
@@ -56,3 +61,4 @@ response
 	"show_theatre": "",
 	"show_system_type": "DIGITAL2D"
 }
+```
