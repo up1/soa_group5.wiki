@@ -23,3 +23,5 @@
 * [Starting Web App and Setup Cross Origin Resource Sharing](https://github.com/up1/soa_group5/wiki/Starting-Web-App-&-CORS)
 
 ## Project Presentation#2
+* [Flow_1 : Movie Detail](https://github.com/up1/soa_group5/wiki/Movie-Detail)
+* [Flow_2 : Cinema Detail](https://github.com/up1/soa_group5/wiki/Cinema-Detail)
