@@ -28,7 +28,7 @@
 
 ## GET /cinema?cinema_zone=...?cinema_group=...
 
-* **Request** : parameter of cinema_zone (east, north, south, west, central, bangkok)
+* **Request** : parameter of cinema_zone (east, north, south, west, central, bangkok)  
                 parameter of cinema_group (major, sf)
 
 * **Response** : 200 OK
