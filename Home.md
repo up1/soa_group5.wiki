@@ -32,3 +32,4 @@
 * [Flow_7 : Movie Detail](https://github.com/up1/soa_group5/wiki/Movie-Detail)
 * [Flow_8 : Cinema Detail](https://github.com/up1/soa_group5/wiki/Cinema-Detail)
 * [Flow_9 : View Showtimes](https://github.com/up1/soa_group5/wiki/Showtime-service)
+* [Flow_10 : Notification](https://github.com/up1/soa_group5/wiki/Notification)
