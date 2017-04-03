@@ -1,6 +1,6 @@
 ## GET /cinema?cinema_zone=...
 * **Request :** 
-    parameter of cinema_zone (east, north, south, west, central, bangkok) 
+    * parameter of cinema_zone (east, north, south, west, central, bangkok) 
 
 * **Response :** 200 OK
 
