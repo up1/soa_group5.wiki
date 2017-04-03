@@ -3,7 +3,7 @@
 # Service & API
 ## GET /movie?keyword=...
 * **Request :** 
-* parameter of keyword (ชื่อหนังภาษาไทยหรือภาษาอังกฤษ)
+ * parameter of keyword (ชื่อหนังภาษาไทยหรือภาษาอังกฤษ)
 
 * **Response :** 200 OK
 ```javascript
