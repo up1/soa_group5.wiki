@@ -33,7 +33,7 @@
 * request : 
 ```javascript
 {
-	"movie_id": 7,
+	"movie_id": 7
 }
 ```
 * response : 200 OK
@@ -68,7 +68,7 @@
 * request : 
 ```javascript
 {
-	"cinema_id": 1,
+	"cinema_id": 1
 }
 ```
 * response : 200 OK
@@ -104,7 +104,7 @@
 ```javascript
 {
 	"movie_id": 1,
-	"cinema_id": 2,
+	"cinema_id": 2
 }
 ```
 
