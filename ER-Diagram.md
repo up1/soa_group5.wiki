@@ -8,3 +8,7 @@
 ## Showtime Database
 
 ![showtime database](https://github.com/up1/soa_group5/blob/master/WikiImage/ER%20Diagram/ER_Showtime.png)
+
+## User Database
+
+![user database](https://github.com/up1/soa_group5/blob/master/WikiImage/ER%20Diagram/ER_User.png)
