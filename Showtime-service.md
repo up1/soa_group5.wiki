@@ -1,5 +1,10 @@
 ## GET /showtime/movie/{id}
-* request : parameter id of movie
+* request : 
+```javascript
+{
+	"movie_id": 1,
+}
+```
 * response : 200 OK
 ```javascript
 {
@@ -16,7 +21,12 @@
 ```
 
 ## GET /showtime/cinema/{id}
-* request : parameter id of cinema
+* request : 
+```javascript
+{
+	"cinema_id": 2,
+}
+```
 * response : 200 OK
 ```javascript
 {
