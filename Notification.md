@@ -9,7 +9,9 @@
 	"username": "test",
 	"noti_status": "yes"
 }
+```
 * **Response :** 200 OK
+```javascript
 {
 	"username": "test",
 	"notification": [
@@ -21,6 +23,7 @@
 		}
 	]
 }
+```
 
 ## POST /notification
 * **Request :**
