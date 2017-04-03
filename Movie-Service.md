@@ -66,7 +66,6 @@
 ```
 
 ## GET /movie/{movie_status} 
-(movie_status = upcoming, now, outdated)
 * Request : 
 ```javascript
 {
