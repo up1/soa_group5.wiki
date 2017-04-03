@@ -2,7 +2,7 @@
 * Request : -
 
 * Response : 200 OK
-```javascript
+```json
 {
     "movies" : [
         {
