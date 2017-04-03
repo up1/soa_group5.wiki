@@ -69,7 +69,19 @@
 * Request : 
 ```javascript
 {
-    "movie_status": "upcoming|now|outdated"
+    "movie_status": "upcoming"
+}
+```
+
+```javascript
+{
+    "movie_status": "now"
+}
+```
+
+```javascript
+{
+    "movie_status": "outdated"
 }
 ```
 
