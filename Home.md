@@ -30,3 +30,4 @@
 * [Flow_5 : Movie List](https://github.com/up1/soa_group5/wiki/Movie-List)
 * [Flow_6 : Movie Detail](https://github.com/up1/soa_group5/wiki/Movie-Detail)
 * [Flow_7 : Cinema Detail](https://github.com/up1/soa_group5/wiki/Cinema-Detail)
+* [Flow_8 : View Showtimes](https://github.com/up1/soa_group5/wiki/Showtime-service)
