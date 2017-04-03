@@ -32,6 +32,7 @@
                      }
                 ]
 }
+```
 
 ## POST /register
 ```javascript
@@ -52,6 +53,7 @@
 {
      "status" : "Created"
 }
+```
 
 ## PUT /users/{username}/edits
 * Request : 
@@ -61,12 +63,14 @@
      "email" : "newemail@somewhere.com",
      "noti_status" : "yes"
 }
+```
 
 * Response : 200 OK
 ```javascript
 {
      "status" : "Data Updated"
 }
+```
 
 ## PUT /users/{username}/newpasswords
 * Request : 
@@ -75,12 +79,14 @@
      "old_password" : "helloworld",
      "new_password" : "xxxxxxxxxx"
 }
+```
 
 * Response : 200 OK
 ```javascript
 {
      "status" : "Password Changed"
 }
+```
 
 ## POST /users/{username}/favourite/{movie_id}
 * Request : 
@@ -89,9 +95,11 @@
      "username" : "caliver",
      "movie_id" : 1
 }
+```
 
 * Response : 201 Created
 ```javascript
 {
      "status" : "Done"
 }
+```
