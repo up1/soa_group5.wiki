@@ -76,6 +76,7 @@
 * Request : 
 ```javascript
 {
+     "username" : "caliver",
      "old_password" : "helloworld",
      "new_password" : "xxxxxxxxxx"
 }
