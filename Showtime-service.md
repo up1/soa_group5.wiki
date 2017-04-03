@@ -1,4 +1,4 @@
-#GET showtime/movie/{id}
+# GET showtime/movie/{id}
 request
 * parameter id of movie
 
