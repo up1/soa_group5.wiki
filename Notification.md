@@ -34,9 +34,9 @@
 
 ```
 ***Sent to E-mail
-```javascript
-* **Response :** 201 Created
 
+* **Response :** 201 Created
+```javascript
 {
 	"email": "test@gmail.com",
 	"movie_id": 1,
