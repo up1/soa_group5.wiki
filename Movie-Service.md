@@ -1,10 +1,7 @@
 ## /movie
 
-## /movie/upcoming
-
-## /movie/now
-
-## /movie/outdate
+## /movie/{movie_status} 
+(upcoming, now, outdated)
 
 ## /movie/{id}
 
