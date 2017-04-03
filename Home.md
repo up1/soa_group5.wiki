@@ -27,5 +27,6 @@
 * [Flow_2 : User Register](https://github.com/up1/soa_group5/wiki/User-Register)
 * [Flow_3 : User Edit User Details](https://github.com/up1/soa_group5/wiki/User-Edit-User-Details)
 * [Flow_4 : User Favourite Movies](https://github.com/up1/soa_group5/wiki/User-Favourite-Movies)
-* [Flow_5 : Movie Detail](https://github.com/up1/soa_group5/wiki/Movie-Detail)
-* [Flow_6 : Cinema Detail](https://github.com/up1/soa_group5/wiki/Cinema-Detail)
+* [Flow_5 : Movie Detail](https://github.com/up1/soa_group5/wiki/Movie-List)
+* [Flow_6 : Movie Detail](https://github.com/up1/soa_group5/wiki/Movie-Detail)
+* [Flow_7 : Cinema Detail](https://github.com/up1/soa_group5/wiki/Cinema-Detail)
