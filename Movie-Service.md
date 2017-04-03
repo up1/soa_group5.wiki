@@ -137,7 +137,11 @@
 }
 ```
 ## GET /movie/{id}
-
+* Request : 
+```javascript
+    "movie_id" : 1
+```
+* Response : 200 OK
 ```javascript
 {
 	"movie_id": 1,
