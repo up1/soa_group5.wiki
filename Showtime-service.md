@@ -16,7 +16,7 @@ response
 	"show_theatre": "",
 	"show_system_type": "DIGITAL2D"
 }
-```javascript
+javascript```
 
 GET showtime/cinema/{id}
 request
