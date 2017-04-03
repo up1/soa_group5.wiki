@@ -1,3 +1,4 @@
+# Service & API
 ## GET /cinema?cinema_zone=...
 * **Request :** 
     * parameter of cinema_zone (east, north, south, west, central, bangkok) 
@@ -57,3 +58,8 @@
 }
 ```
 
+____
+
+# Database & Table
+
+![cinema database](https://github.com/up1/soa_group5/blob/master/WikiImage/ER%20Diagram/ER_Cinema.png)
