@@ -1,5 +1,34 @@
 # UI
 # Service & API
+## GET /showtime
+* request : -
+* response : 200 OK
+```javascript
+[
+	{
+		"showtime_id": 1,
+		"movie_id": 7,
+		"cinema_id": 1,
+		"show_language": "EN/TH",
+		"show_time": "22:00",
+		"show_date": "2017-03-04",
+		"show_movie_link": "http://www.majorcineplex.com/booking/select-tickets.php?sessionId=41521",
+		"show_theatre": "1",
+		"show_system_type": "DIGITAL2D"
+	},
+	{
+		"showtime_id": 4,
+		"movie_id": 6,
+		"cinema_id": 1,
+		"show_language": "EN/TH",
+		"show_time": "21:30",
+		"show_date": "2017-03-04",
+		"show_movie_link": "http://www.majorcineplex.com/booking/select-tickets.php?sessionId=41535",
+		"show_theatre": "6",
+		"show_system_type": "DIGITAL2D"
+	}
+]
+```
 ## GET /showtime/movie/{id}
 * request : 
 ```javascript
