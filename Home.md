@@ -23,5 +23,9 @@
 * [Starting Web App and Setup Cross Origin Resource Sharing](https://github.com/up1/soa_group5/wiki/Starting-Web-App-&-CORS)
 
 ## Project Presentation#2
-* [Flow_1 : Movie Detail](https://github.com/up1/soa_group5/wiki/Movie-Detail)
-* [Flow_2 : Cinema Detail](https://github.com/up1/soa_group5/wiki/Cinema-Detail)
+* [Flow_1 : User Login](https://github.com/up1/soa_group5/wiki/User-Login)
+* [Flow_2 : User Register](https://github.com/up1/soa_group5/wiki/User-Register)
+* [Flow_3 : User Edit User Details](https://github.com/up1/soa_group5/wiki/User-Edit-User-Details)
+* [Flow_4 : User Favourite Movies](https://github.com/up1/soa_group5/wiki/User-Favourite-Movies)
+* [Flow_5 : Movie Detail](https://github.com/up1/soa_group5/wiki/Movie-Detail)
+* [Flow_6 : Cinema Detail](https://github.com/up1/soa_group5/wiki/Cinema-Detail)
