@@ -1,3 +1,5 @@
+# UI
+#Service & API
 ## GET /showtime/movie/{id}
 * request : 
 ```javascript
@@ -91,3 +93,4 @@
 	"show_system_type": "DIGITAL2D"
 }
 ```
+# Database & Table
