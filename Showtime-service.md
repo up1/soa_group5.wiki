@@ -9,11 +9,11 @@ response
 	"showtime_id": 1,
 	"movie_id": 1,
 	"cinema_id": 2,
-	"show_language": "EN",
-	"show_time": "12:40",
-	"show_date": "2017-03-05",
-	"show_movie_link": "",
-	"show_theatre": "",
+	"show_language": "EN/TH",
+	"show_time": "22:00",
+	"show_date": "2017-03-04",
+	"show_movie_link": "http://www.majorcineplex.com/booking/select-tickets.php?sessionId=41521",
+	"show_theatre": "1",
 	"show_system_type": "DIGITAL2D"
 }
 ```
@@ -30,10 +30,10 @@ response
 	"movie_id": 1,
 	"cinema_id": 2,
 	"show_language": "EN",
-	"show_time": "12:40",
+	"show_time": "21:10",
 	"show_date": "2017-03-05",
-	"show_movie_link": "",
-	"show_theatre": "",
+	"show_movie_link": "http://booking.sfcinemacity.com/visSelectTickets.aspx?cinemacode=9905&txtSessionId=15150&visLang=2",
+	"show_theatre": "5",
 	"show_system_type": "DIGITAL2D"
 }
 ```
@@ -54,11 +54,11 @@ response
 	"showtime_id": 1,
 	"movie_id": 4,
 	"cinema_id": 1,
-	"show_language": "EN",
-	"show_time": "12:40",
+	"show_language": "TH/EN",
+	"show_time": "20:30",
 	"show_date": "2017-03-05",
-	"show_movie_link": "",
-	"show_theatre": "",
+	"show_movie_link": "http://www.majorcineplex.com/booking/select-tickets.php?sessionId=41555",
+	"show_theatre": "9",
 	"show_system_type": "DIGITAL2D"
 }
 ```
