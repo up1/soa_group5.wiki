@@ -1,4 +1,4 @@
-# Movie Service & API
+# Service & API
 ## GET /movie
 * Request : -
 
