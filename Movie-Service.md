@@ -1,7 +1,7 @@
 ## /movie
 
 ## /movie/{movie_status} 
-(upcoming, now, outdated)
+(movie_status = upcoming | now | outdated)
 
 ## /movie/{id}
 
