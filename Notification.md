@@ -34,6 +34,7 @@
 
 ```
 ***Sent to E-mail
+```javascript
 * **Response :** 201 Created
 
 {
@@ -65,3 +66,4 @@
 		}
 	]
 }
+```
