@@ -1,8 +1,8 @@
 # Service & API
 ## GET /movie
-* Request : -
+* **Request :** -
 
-* Response : 200 OK
+* **Response :** 200 OK
 ```javascript
 {
 	"movies": [
@@ -67,7 +67,7 @@
 ```
 
 ## GET /movie/{movie_status} 
-* Request : 
+* **Request :** 
 ```javascript
 {
     "movie_status": "upcoming"
@@ -86,7 +86,7 @@
 }
 ```
 
-* Response : 200 OK
+* **Response :** 200 OK
 ```javascript
 {
 	"movies": [
@@ -150,11 +150,11 @@
 }
 ```
 ## GET /movie/{id}
-* Request : 
+* **Request :** 
 ```javascript
     "movie_id" : 1
 ```
-* Response : 200 OK
+* **Response :** 200 OK
 ```javascript
 {
 	"movie_id": 1,
