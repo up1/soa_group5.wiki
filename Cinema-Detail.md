@@ -30,7 +30,7 @@
 }
 ```
 
-## GET /cinema?cinema_zone=...?cinema_group=...
+## GET /cinema?cinema_zone=...&cinema_group=...
 
 * **Request** : 
     * parameter of cinema_zone (east, north, south, west, central, bangkok)  
