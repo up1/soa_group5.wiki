@@ -12,4 +12,4 @@
   * [Design the media types](https://github.com/up1/soa_group5/wiki/Design-the-media-types)
   * [Service design blueprint](https://github.com/up1/soa_group5/wiki/Service-design-blueprint)
 * [Run Web App and Setup CORS](https://github.com/up1/soa_group5/wiki/Starting-Web-App-&-CORS)
-* [Spring Boot Actuator](https://github.com/up1/soa_group5/wiki/Spring-Boot-Actuator)
+* [Prometheus & Grafana](https://github.com/up1/soa_group5/wiki/Prometheus-&-Grafana)
